@@ -21,7 +21,7 @@ button:focus {
 }
 
 body {
-    font-family: 'Manrope', sans-serif;
+    font-family: var(--font-body);
     background: var(--white);
     min-height: 100vh;
 }
@@ -30,7 +30,7 @@ body {
     text-align: right;
 }
 h1 {
-    font-family: 'Space Grotesk';
+    font-family: var(--font-display);
 }
 
 /* ===== ZOOM HINT  card anchored to a photo ===== */
@@ -107,7 +107,7 @@ h1 {
 
 .zoom-hint-text strong {
     display: block;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-body);
     font-size: 0.9rem;
     font-weight: 600;
     color: var(--black);
@@ -115,7 +115,7 @@ h1 {
 }
 
 .zoom-hint-text p {
-    font-family: 'Manrope', sans-serif;
+    font-family: var(--font-body);
     font-size: 0.78rem;
     line-height: 1.4;
     color: rgba(0, 0, 0, 0.6);
@@ -186,6 +186,7 @@ h1 {
     justify-self: center;
     font-size: 40px;
     margin-bottom: 40px;
+    font-weight: 600;
 }
 .BY-titel {
     background: linear-gradient(90deg, var(--black) 51%, var(--yellow) 49%);
@@ -296,7 +297,7 @@ h1 {
     background: var(--paper);
     border: 1px solid rgba(0, 0, 0, 0.06);
     color: #2b1a0c;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-body);
     font-size: 0.72rem;
     font-weight: 600;
     padding: 7px 14px;
@@ -326,7 +327,7 @@ h1 {
     border-radius: 12px;
     padding: 14px 16px;
     box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-body);
     font-size: 0.82rem;
     line-height: 1.5;
     color: #3a2c1c;

@@ -52,7 +52,7 @@ class mincontact extends HTMLElement {
 .mini-contact-text p {
     margin: 0;
 
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--font-body);
 
     font-size: 16px;
     line-height: 1.5;

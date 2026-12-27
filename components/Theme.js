@@ -48,7 +48,6 @@ class Theme extends HTMLElement {
     }
     
     body {
-    font-family: "Plus Jakarta Sans", sans-serif;
     background: var(--white) !important;
     min-height: 100vh;
     }
@@ -56,9 +55,6 @@ class Theme extends HTMLElement {
     .ar-text{
     direction: rtl;
     text-align: right;
-    }
-    h1 {
-    font-family: "Sora", sans-serif;
     }
     ::selection {
     background: rgb(var(--orange-) / 60%);

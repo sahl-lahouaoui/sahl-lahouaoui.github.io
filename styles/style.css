@@ -41,6 +41,25 @@
     justify-content: center;
 
     margin: 40px 0 100px;
+
+    flex-direction: column;
+}
+
+.porttitel {
+    align-self: center;
+    font-family: var(--font-display);
+
+    color: #1f1d1b;
+
+    font-size: clamp(2rem, 6vw, 3rem);
+
+    font-weight: 600;
+
+    line-height: 1;
+
+    letter-spacing: 0em;
+
+    margin-bottom: clamp(24px, 6vw, 80px);
 }
 
 .port-links {
@@ -241,6 +260,7 @@
         font-weight: 900;
         color: var(--orange);
         display: block;
+        margin-top: 12px;
     }
     .hero-img {
         width: 180%;

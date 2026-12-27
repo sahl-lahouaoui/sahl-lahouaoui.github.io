@@ -67,7 +67,7 @@
     background: var(--paper);
     border: 1px solid rgba(0, 0, 0, 0.06);
     color: #2b1a0c;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-body);
     font-size: 0.72rem;
     font-weight: 600;
     padding: 7px 14px;
@@ -97,7 +97,7 @@
     border-radius: 12px;
     padding: 14px 16px;
     box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-body);
     font-size: 0.82rem;
     line-height: 1.5;
     color: #3a2c1c;

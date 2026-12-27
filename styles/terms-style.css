@@ -18,7 +18,7 @@
 }
 
 .terms-title {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-display);
     font-size: clamp(2rem, 5vw, 2.6rem);
     font-weight: 600;
     color: var(--black);
@@ -26,7 +26,7 @@
 }
 
 .terms-updated {
-    font-family: 'Manrope', sans-serif;
+    font-family: var(--font-body);
     font-size: 0.9rem;
     color: rgba(0, 0, 0, 0.5);
     letter-spacing: 0.3px;
@@ -39,7 +39,7 @@
 }
 
 .terms-item h2 {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-display);
     font-size: 1.15rem;
     font-weight: 600;
     color: #5b3a22;
@@ -47,7 +47,7 @@
 }
 
 .terms-item p {
-    font-family: 'Manrope', sans-serif;
+    font-family: var(--font-body);
     font-size: 0.95rem;
     line-height: 1.75;
     color: rgba(26, 26, 26, 0.8);
