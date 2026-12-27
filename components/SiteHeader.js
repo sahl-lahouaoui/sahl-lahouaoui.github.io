@@ -327,11 +327,11 @@ class SiteHeader extends HTMLElement {
 
   
   <a href="index.html"><img
-    src="images/logo/logo-secondary.webp"
-    srcset="images/responsive/logo/logo-secondary-480.webp 480w, images/responsive/logo/logo-secondary-768.webp 768w, images/responsive/logo/logo-secondary-1200.webp 1200w"
+    src="images/responsive/logo/logo-secondary-96.webp"
+    srcset="images/responsive/logo/logo-secondary-64.webp 64w, images/responsive/logo/logo-secondary-96.webp 96w, images/responsive/logo/logo-secondary-480.webp 480w, images/responsive/logo/logo-secondary-768.webp 768w, images/responsive/logo/logo-secondary-1200.webp 1200w"
     sizes="35px"
-    width="1280"
-    height="1280"
+    width="96"
+    height="96"
     decoding="async"
     alt="Sahl logo"
     class="logo"
