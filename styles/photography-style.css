@@ -232,6 +232,7 @@ h1 {
 .colored-photos img,
 .dabab-photos img {
     width: 280px;
+    height: auto;
     border-radius: 10px;
     display: flex;
     flex-direction: column;
@@ -391,6 +392,28 @@ h1 {
     .BY1 img {
         width: 280px;
         height: auto;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .black-white,
+    .black-yellow,
+    .colored {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+
+    .BY-photos,
+    .colored-photos,
+    .dabab-photos {
+        gap: clamp(20px, 3vw, 32px);
+    }
+
+    .BY-photos img,
+    .colored-photos img,
+    .dabab-photos img,
+    .BY1 img {
+        width: min(280px, 29vw);
     }
 }
 

@@ -197,8 +197,19 @@ class SiteHeader extends HTMLElement {
     width: 100%;
   }
 
+  @media (max-width: 1024px) {
+    .header {
+      padding: 16px 24px;
+    }
+
+    .nav-links a {
+      padding-right: 10px;
+      padding-left: 10px;
+    }
+  }
+
       /* ===== RESPONSIVE: phone size ===== */
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
       .header {
       padding: 16px 20px;
     }
@@ -314,14 +325,24 @@ class SiteHeader extends HTMLElement {
       </style>
       <header class="header">
 
-  <img src="images/logo/logo-secondary.webp" alt="logo" class="logo">
+  
+  <a href="index.html"><img
+    src="images/logo/logo-secondary.webp"
+    srcset="images/responsive/logo/logo-secondary-480.webp 480w, images/responsive/logo/logo-secondary-768.webp 768w, images/responsive/logo/logo-secondary-1200.webp 1200w"
+    sizes="35px"
+    width="1280"
+    height="1280"
+    decoding="async"
+    alt="Sahl logo"
+    class="logo"
+  ></a>
 
    <ul class="nav-links" id="navLinks">
     <li><a href="index.html" data-i18n="nav_home">Home</a></li>
     <li><a href="index.html#about" data-i18n="nav_about">About</a></li>
     <li><a href="index.html#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
     <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
-    <li><a href="#" data-i18n="nav_work">Work</a></li>
+    <li><a href="#" data-i18n=""></a></li>
   </ul>
 
      <div class="right-controls">

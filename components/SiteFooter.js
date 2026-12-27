@@ -211,11 +211,14 @@ class SiteFooter extends HTMLElement {
 
             <img
               src="images/logo/logo-monochrome.webp"
+              srcset="images/responsive/logo/logo-monochrome-480.webp 480w, images/responsive/logo/logo-monochrome-768.webp 768w, images/responsive/logo/logo-monochrome-1200.webp 1200w, images/responsive/logo/logo-monochrome-1600.webp 1600w"
+              sizes="191px"
               alt="Sahl logo"
               class="footer-logo"
               loading="lazy"
-              width="140"
-              height="70"
+              decoding="async"
+              width="3563"
+              height="1304"
             >
 
             <p data-i18n="footer_tagline">
@@ -260,7 +263,7 @@ class SiteFooter extends HTMLElement {
               </li>
 
               <li>
-                <a href="terms.html">
+                <a href="terms.html" data-i18n="foter_TC">
                   Terms & Conditions
                 </a>
               </li>

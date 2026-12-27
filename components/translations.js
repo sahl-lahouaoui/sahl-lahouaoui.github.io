@@ -8,7 +8,7 @@ export const translations = {
         nav_about: 'نبذة عني',
         nav_portfolio: 'معرض الاعمال',
         nav_contact: 'تواصل معي',
-        nav_work: 'اعمال',
+        foter_TC: 'الشروط والأحكام',
         info_icon: 'عرض التفاصيل',
         black_white_titel: 'الأبيض و الأسود',
         view_info1:
@@ -93,7 +93,7 @@ export const translations = {
         nav_about: 'À propos',
         nav_portfolio: 'Portfolio',
         nav_contact: 'Me contacter',
-        nav_work: 'Projets',
+        foter_TC: 'Conditions générales',
         info_icon: 'Voir les détails',
         black_white_titel: 'Noir et Blanc',
         view_info1:

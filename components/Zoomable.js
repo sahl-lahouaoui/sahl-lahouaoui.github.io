@@ -52,7 +52,7 @@ class Zoomable extends HTMLElement {
 
         document.querySelectorAll('.zoomable').forEach((img) => {
             img.addEventListener('click', () => {
-                lightboxImg.src = img.src;
+                lightboxImg.src = img.dataset.fullSrc || img.currentSrc || img.src;
                 lightboxImg.alt = img.alt;
                 lightboxOverlay.classList.add('open');
                 document.body.style.overflow = 'hidden';
