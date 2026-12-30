@@ -20,7 +20,7 @@
 .hero-subtitel-pc {
     font-size: 3vw;
     font-weight: 900;
-    color: #585856;
+    color: #332c2a;
 }
 
 .hero-subtitel-phone {
@@ -49,7 +49,7 @@
     align-self: center;
     font-family: var(--font-display);
 
-    color: #1f1d1b;
+    color: #332c2a;
 
     font-size: clamp(2rem, 6vw, 3rem);
 
