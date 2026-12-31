@@ -7,26 +7,32 @@
         <meta name="description" content="Portfolio of Sahl Lahouaoui" />
         <meta name="author" content="Sahl Lahouaoui" />
         <meta name="theme-color" content="var(--black)" />
-        <link rel="icon" href="images/logo/logo-favicon.webp" />
+        <link rel="icon" href="/images/logo/logo-favicon.webp" />
         <meta property="og:title" content="Sahl Portfolio" />
-        <meta property="og:image" content="images/logo/preview.webp" />
+        <meta property="og:image" content="/images/logo/preview.webp" />
         <meta property="og:type" content="website" />
-        <link rel="stylesheet" href="styles/design-style.css" />
+        <link rel="stylesheet" href="/styles/design-style.css" />
         <link
             rel="preload"
-            href="assets/fonts/rubik-latin.woff2"
+            href="/assets/fonts/rubik-latin.woff2"
             as="font"
             type="font/woff2"
             crossorigin
         />
-        <link rel="preload" href="assets/fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin />
-        <link rel="stylesheet" href="styles/fonts.css" />
+        <link
+            rel="preload"
+            href="/assets/fonts/fredoka-latin.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="/styles/fonts.css" />
         <meta name="color-scheme" content="light" />
         <title>design - Sahl</title>
     </head>
     <body>
         <site-loader></site-loader>
-        <script type="module" src="components/SiteLoader.js"></script>
+        <script type="module" src="/components/SiteLoader.js"></script>
         <site-theme></site-theme>
         <site-header></site-header>
         <zoomable-photos></zoomable-photos>
@@ -36,14 +42,18 @@
                 <div class="carde1">
                     <h1>Traditional Version</h1>
                     <img
-                        src="images/design candy.webp"
-                        srcset="images/responsive/design-candy-480.webp 480w, images/responsive/design-candy-768.webp 768w, images/responsive/design-candy-1200.webp 1200w"
+                        src="/images/design candy.webp"
+                        srcset="
+                            /images/responsive/design-candy-480.webp   480w,
+                            /images/responsive/design-candy-768.webp   768w,
+                            /images/responsive/design-candy-1200.webp 1200w
+                        "
                         sizes="(max-width: 768px) min(90vw, 300px), (max-width: 1024px) min(38vw, 300px), 300px"
                         width="1358"
                         height="1920"
                         loading="lazy"
                         decoding="async"
-                        data-full-src="images/design candy.webp"
+                        data-full-src="/images/design candy.webp"
                         alt="Traditional candy design illustration"
                         class="zoomable"
                     />
@@ -51,14 +61,18 @@
                 <div class="carde2">
                     <h1>Digital Version</h1>
                     <img
-                        src="images/design candy DG.webp"
-                        srcset="images/responsive/design-candy-DG-480.webp 480w, images/responsive/design-candy-DG-768.webp 768w, images/responsive/design-candy-DG-1200.webp 1200w"
+                        src="/images/design candy DG.webp"
+                        srcset="
+                            /images/responsive/design-candy-DG-480.webp   480w,
+                            /images/responsive/design-candy-DG-768.webp   768w,
+                            /images/responsive/design-candy-DG-1200.webp 1200w
+                        "
                         sizes="(max-width: 768px) min(90vw, 300px), (max-width: 1024px) min(38vw, 300px), 300px"
                         width="1358"
                         height="1920"
                         loading="lazy"
                         decoding="async"
-                        data-full-src="images/design candy DG.webp"
+                        data-full-src="/images/design candy DG.webp"
                         alt="Digital candy design illustration"
                         class="zoomable"
                     />
@@ -74,11 +88,11 @@
 
         <c-s></c-s>
         <site-footer></site-footer>
-        <script type="module" src="components/SiteFooter.js"></script>
-        <script type="module" src="components/SiteHeader.js"></script>
-        <script type="module" src="components/Zoomable.js"></script>
-        <script type="module" src="components/Theme.js"></script>
-        <script type="module" src="components/ComingSoon.js"></script>
+        <script type="module" src="/components/SiteFooter.js"></script>
+        <script type="module" src="/components/SiteHeader.js"></script>
+        <script type="module" src="/components/Zoomable.js"></script>
+        <script type="module" src="/components/Theme.js"></script>
+        <script type="module" src="/components/ComingSoon.js"></script>
 
         <script>
             // ===== Info button (view details popup) =====

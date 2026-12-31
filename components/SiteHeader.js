@@ -326,9 +326,9 @@ class SiteHeader extends HTMLElement {
       <header class="header">
 
   
-  <a href="index.html"><img
-    src="images/responsive/logo/logo-secondary-96.webp"
-    srcset="images/responsive/logo/logo-secondary-64.webp 64w, images/responsive/logo/logo-secondary-96.webp 96w, images/responsive/logo/logo-secondary-480.webp 480w, images/responsive/logo/logo-secondary-768.webp 768w, images/responsive/logo/logo-secondary-1200.webp 1200w"
+  <a href="/index.html"><img
+    src="/images/responsive/logo/logo-secondary-96.webp"
+    srcset="/images/responsive/logo/logo-secondary-64.webp 64w, /images/responsive/logo/logo-secondary-96.webp 96w, /images/responsive/logo/logo-secondary-480.webp 480w, /images/responsive/logo/logo-secondary-768.webp 768w, /images/responsive/logo/logo-secondary-1200.webp 1200w"
     sizes="35px"
     width="96"
     height="96"
@@ -338,10 +338,10 @@ class SiteHeader extends HTMLElement {
   ></a>
 
    <ul class="nav-links" id="navLinks">
-    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
-    <li><a href="index.html#about" data-i18n="nav_about">About</a></li>
-    <li><a href="index.html#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
-    <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
+    <li><a href="/index.html" data-i18n="nav_home">Home</a></li>
+    <li><a href="/index.html#about" data-i18n="nav_about">About</a></li>
+    <li><a href="/index.html#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
+    <li><a href="/index.html#contact" data-i18n="nav_contact">Contact</a></li>
     <li><a href="#" data-i18n=""></a></li>
   </ul>
 

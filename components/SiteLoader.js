@@ -36,8 +36,8 @@ class SiteLoader extends HTMLElement {
       </style>
       <div id="loader">
   <span><img
-    src="images/logo/logo-monochrome.webp"
-    srcset="images/responsive/logo/logo-monochrome-480.webp 480w, images/responsive/logo/logo-monochrome-768.webp 768w, images/responsive/logo/logo-monochrome-1200.webp 1200w, images/responsive/logo/logo-monochrome-1600.webp 1600w"
+    src="/images/logo/logo-monochrome.webp"
+    srcset="/images/responsive/logo/logo-monochrome-480.webp 480w, /images/responsive/logo/logo-monochrome-768.webp 768w, /images/responsive/logo/logo-monochrome-1200.webp 1200w, /images/responsive/logo/logo-monochrome-1600.webp 1600w"
     sizes="250px"
     width="3563"
     height="1304"

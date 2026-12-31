@@ -210,8 +210,8 @@ class SiteFooter extends HTMLElement {
           <div class="footer-brand">
 
             <img
-              src="images/logo/logo-monochrome.webp"
-              srcset="images/responsive/logo/logo-monochrome-480.webp 480w, images/responsive/logo/logo-monochrome-768.webp 768w, images/responsive/logo/logo-monochrome-1200.webp 1200w, images/responsive/logo/logo-monochrome-1600.webp 1600w"
+              src="/images/logo/logo-monochrome.webp"
+              srcset="/images/responsive/logo/logo-monochrome-480.webp 480w, /images/responsive/logo/logo-monochrome-768.webp 768w, /images/responsive/logo/logo-monochrome-1200.webp 1200w, /images/responsive/logo/logo-monochrome-1600.webp 1600w"
               sizes="191px"
               alt="Sahl logo"
               class="footer-logo"
@@ -239,31 +239,31 @@ class SiteFooter extends HTMLElement {
             <ul>
 
               <li>
-                <a href="index.html" data-i18n="nav_home">
+                <a href="/index.html" data-i18n="nav_home">
                   Home
                 </a>
               </li>
 
               <li>
-                <a href="index.html#about" data-i18n="nav_about">
+                <a href="/index.html#about" data-i18n="nav_about">
                   About
                 </a>
               </li>
 
               <li>
-                <a href="index.html#portfolio" data-i18n="nav_portfolio">
+                <a href="/index.html#portfolio" data-i18n="nav_portfolio">
                   Portfolio
                 </a>
               </li>
 
               <li>
-                <a href="index.html#contact" data-i18n="nav_contact">
+                <a href="/index.html#contact" data-i18n="nav_contact">
                   Contact
                 </a>
               </li>
 
               <li>
-                <a href="terms.html" data-i18n="foter_TC">
+                <a href="/terms/index.html" data-i18n="footer_TC">
                   Terms & Conditions
                 </a>
               </li>
@@ -283,13 +283,9 @@ class SiteFooter extends HTMLElement {
 
             <nav class="footer-social-icons" aria-label="Social media links">
 
-
-              <!--
-                TODO: replace with your real Instagram profile URL.
-                This was pointing at 404.html in the original file.
-              -->
+              <!-- Instagram -->
               <a
-                href="404.html"
+                href="https://www.instagram.com/che4do/"
                 aria-label="Instagram"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -331,7 +327,7 @@ class SiteFooter extends HTMLElement {
 
 
               <!-- WhatsApp -->
-
+              <!--
               <a
                 href="https://wa.me/212649407895"
                 aria-label="WhatsApp"
@@ -390,7 +386,7 @@ class SiteFooter extends HTMLElement {
 
                 </svg>
 
-              </a>
+              </a>  -->
 
 
               <!-- Email -->
